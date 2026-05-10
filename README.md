@@ -1,5 +1,8 @@
-# Where are the cats?
+# HKUST EMIA2020 Spring 2026 Group Elder-Man prototype
 
-The author of the cats has asked that we don't freely distribute the cat assets in GitHub. 
-
-If you want to make custom cat colors or animations, you'll need to buy the [catset](https://seethingswarm.itch.io/catset) on itch and customize it from there.
+- Caring voice checkin
+- Contactless sleeping monitoring
+- Photo-based food recognition
+- Customized pill reminder
+- Virtual pet
+- Bottle raise arm exercise (requires camera access) 
